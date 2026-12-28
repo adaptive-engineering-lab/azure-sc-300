@@ -153,12 +153,7 @@ function AccountSection({
   email: string;
   onSignOut: () => Promise<void>;
 }) {
-  const [optIn, setOptIn] = useState(false);
-  const [optInError, setOptInError] = useState(false);
   const [nameRejected, setNameRejected] = useState(false);
-  // The name as stored, which is what the database checks when joining.
-  const [savedName, setSavedName] = useState('');
-  const canJoin = savedName.trim().length > 0 && savedName.trim().length <= 30;
   const [displayName, setDisplayName] = useState('');
   const [status, setStatus] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
   const [confirmText, setConfirmText] = useState('');
@@ -167,14 +162,10 @@ function AccountSection({
   useEffect(() => {
     supabase()
       .from('profiles')
-      .select('display_name, leaderboard_opt_in')
+      .select('display_name')
       .single()
       .then(({ data }) => {
-        setOptIn(data?.leaderboard_opt_in === true);
-        if (data?.display_name) {
-          setDisplayName(data.display_name);
-          setSavedName(data.display_name);
-        }
+        if (data?.display_name) setDisplayName(data.display_name);
       });
   }, []);
 
@@ -182,25 +173,9 @@ function AccountSection({
     setStatus('saving');
     const { error } = await supabase().from('profiles').update({ display_name: displayName })
       .eq('id', userId);
-    if (!error) setSavedName(displayName);
     // 23514: the database rejected the name (leaderboard rules).
     setNameRejected(error?.code === '23514');
     setStatus(error ? 'error' : 'saved');
-  }
-
-  async function toggleOptIn(next: boolean) {
-    setOptIn(next);
-    setOptInError(false);
-    setNameRejected(false);
-    const { error } = await supabase()
-      .from('profiles')
-      .update({ leaderboard_opt_in: next })
-      .eq('id', userId);
-    if (error) {
-      setOptIn(!next);
-      if (error.code === '23514') setNameRejected(true);
-      else setOptInError(true);
-    }
   }
 
   async function deleteAccount() {
@@ -250,27 +225,14 @@ function AccountSection({
 
       <fieldset className="rounded-lg bg-bg-elevated p-4">
         <legend className="px-1 text-sm font-semibold text-fg-muted">Leaderboard</legend>
-        <label className="mt-2 flex items-center gap-3 text-sm">
-          <input
-            type="checkbox"
-            checked={optIn}
-            disabled={!optIn && !canJoin}
-            onChange={(e) => void toggleOptIn(e.target.checked)}
-            className="h-4 w-4 accent-accent"
-          />
-          <span>Show my display name and score to others who have joined</span>
-        </label>
-        {!optIn && !canJoin && (
-          <p className="mt-2 text-xs text-fg-muted">
-            Save a display name (up to 30 characters) above to join.
-          </p>
-        )}
+        <p className="text-sm text-fg-muted">
+          Your display name and score are shown to other players once you save a name.
+        </p>
         {nameRejected && (
           <p role="alert" className="mt-2 text-sm text-error">
-            That name isn’t allowed on the leaderboard. Please choose another.
+            That name isn’t allowed. Please choose another.
           </p>
         )}
-        {optInError && <p className="mt-2 text-sm text-error">Failed — try again.</p>}
         <Link to={ROUTES.leaderboard} className="mt-3 inline-block text-sm text-accent underline">
           View leaderboard →
         </Link>

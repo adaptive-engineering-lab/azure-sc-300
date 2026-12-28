@@ -101,10 +101,10 @@ export default function PrivacyPolicyPage() {
 
       <Section title="5. Who else can access it">
         <p>
-          If you turn on the leaderboard in Settings (it is off by default),
-          other signed-in users who have also turned it on can see your display
-          name, your total score and the number of quizzes you have taken. Turn
-          it off at any time to be removed.
+          If you sign in and save a display name, other signed-in users who have
+          saved one can see your display name, your total score and the number
+          of quizzes you have taken on the leaderboard. Without a display name
+          you are not listed.
         </p>
         <p className="mt-2">
           Otherwise, only the Service operator(s) and our infrastructure providers

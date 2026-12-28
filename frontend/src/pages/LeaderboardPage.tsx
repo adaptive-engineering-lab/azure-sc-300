@@ -27,7 +27,7 @@ export default function LeaderboardPage() {
         <p className="text-fg-muted">Loading…</p>
       ) : !user ? (
         <div className="rounded-lg bg-bg-elevated p-4">
-          <p>Sign in to join the leaderboard.</p>
+          <p>Sign in to see the leaderboard.</p>
           <Link
             to={ROUTES.signIn}
             className="mt-4 inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-accent-fg"
@@ -68,13 +68,13 @@ function Rankings() {
     );
   }
   if (rows === null) return <p className="text-fg-muted">Loading…</p>;
-  // No rows at all means the caller has not opted in (they would be in it).
+  // No rows at all means the caller has no valid name (they would be in it).
   if (rows.length === 0) {
     return (
       <div className="rounded-lg bg-bg-elevated p-4">
-        <p>You haven’t joined yet.</p>
+        <p>Choose a display name first.</p>
         <p className="mt-1 text-sm text-fg-muted">
-          Turn on the leaderboard in Settings to see other players and appear yourself.
+          Save one in Settings to see the leaderboard and appear on it.
         </p>
         <Link to={ROUTES.settings} className="mt-3 inline-block text-sm text-accent underline">
           Open Settings
