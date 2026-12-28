@@ -1,0 +1,114 @@
+{
+  "exams": [
+    {
+      "code": "SC-300",
+      "title": "Microsoft Identity and Access Administrator",
+      "certificationTitle": "Microsoft Certified: Identity and Access Administrator Associate",
+      "level": "Intermediate",
+      "passMark": 700,
+      "productionUrl": "sc-300.yourdomain.com",
+      "skillsMeasuredAsOf": "2026-10-28",
+
+      "domains": [
+        {
+          "slug": "user-identities",
+          "label": "User Identities",
+          "weight": "20-25",
+          "topics": [
+            "Configure and manage a Microsoft Entra tenant (roles, administrative units, domains, tenant settings)",
+            "Create, configure, and manage users, groups, devices, and licenses",
+            "Implement and manage external identities and cross-tenant access",
+            "Implement and manage hybrid identity (Entra Connect Sync, Cloud Sync, PHS, PTA, SSO)"
+          ]
+        },
+        {
+          "slug": "authentication-access",
+          "label": "Authentication & Access",
+          "weight": "25-30",
+          "topics": [
+            "Plan, implement, and manage Microsoft Entra user authentication (MFA, SSPR, passkeys, Windows Hello)",
+            "Plan, implement, and manage Microsoft Entra Conditional Access",
+            "Manage risk by using Microsoft Entra ID Protection",
+            "Implement Global Secure Access (Private Access, Internet Access)"
+          ]
+        },
+        {
+          "slug": "workload-identities",
+          "label": "Workload Identities",
+          "weight": "20-25",
+          "topics": [
+            "Plan and implement identities for applications and Azure workloads (managed identities, service principals)",
+            "Plan, implement, and monitor the integration of enterprise applications",
+            "Plan and implement app registrations (API permissions, app roles, consent)",
+            "Manage and monitor app access by using Microsoft Defender for Cloud Apps"
+          ]
+        },
+        {
+          "slug": "identity-governance",
+          "label": "Identity Governance",
+          "weight": "20-25",
+          "topics": [
+            "Plan and implement entitlement management (catalogs, access packages, connected organizations)",
+            "Plan, implement, and manage access reviews",
+            "Plan and implement privileged access with Microsoft Entra PIM",
+            "Monitor identity activity by using logs, workbooks, KQL, and Identity Secure Score"
+          ]
+        }
+      ],
+
+      "learningPaths": [
+        {
+          "id": "idmgmt",
+          "title": "Implement an identity management solution",
+          "url": "https://learn.microsoft.com/training/paths/implement-identity-management-solution/",
+          "moduleCount": 4,
+          "domains": ["user-identities"]
+        },
+        {
+          "id": "authaccess",
+          "title": "Implement an authentication and access management solution",
+          "url": "https://learn.microsoft.com/training/paths/implement-authentication-access-management-solution/",
+          "moduleCount": 6,
+          "domains": ["authentication-access"]
+        },
+        {
+          "id": "appaccess",
+          "title": "Implement access management for apps",
+          "url": "https://learn.microsoft.com/training/paths/implement-access-management-for-apps/",
+          "moduleCount": 4,
+          "domains": ["workload-identities"]
+        },
+        {
+          "id": "governance",
+          "title": "Plan and implement an identity governance strategy",
+          "url": "https://learn.microsoft.com/training/paths/plan-implement-identity-governance-strategy/",
+          "moduleCount": 4,
+          "domains": ["identity-governance"]
+        }
+      ],
+
+      "questionTargets": {
+        "total": 0,
+        "perDomain": {
+          "user-identities": 0,
+          "authentication-access": 0,
+          "workload-identities": 0,
+          "identity-governance": 0
+        },
+        "byType": {
+          "mcq": 0,
+          "code-review": 0
+        }
+      },
+
+      "gameModes": {
+        "mcq": true,
+        "codeReview": false
+      },
+
+      "difficultyConfig": {
+        "defaultMax": 3
+      }
+    }
+  ]
+}
