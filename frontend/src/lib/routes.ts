@@ -5,6 +5,7 @@ export const ROUTES = {
   codeReview: '/learn/code-review',
   progress: '/progress',
   history: '/history',
+  leaderboard: '/leaderboard',
   settings: '/settings',
   signIn: '/sign-in',
   authCallback: '/auth/callback',

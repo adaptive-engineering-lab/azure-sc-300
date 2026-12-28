@@ -17,6 +17,7 @@ const CodeReviewPage = lazy(() => import('./pages/CodeReviewPage'));
 const CodeReviewSessionPage = lazy(() => import('./pages/CodeReviewSessionPage'));
 const ProgressPage = lazy(() => import('./pages/ProgressPage'));
 const HistoryPage = lazy(() => import('./pages/HistoryPage'));
+const LeaderboardPage = lazy(() => import('./pages/LeaderboardPage'));
 const SettingsPage = lazy(() => import('./pages/SettingsPage'));
 const SignInPage = lazy(() => import('./pages/SignInPage'));
 const AuthCallbackPage = lazy(() => import('./pages/AuthCallbackPage'));
@@ -47,6 +48,7 @@ const router = createBrowserRouter([
         : [{ path: `${ROUTES.codeReview}/*`, element: <Navigate to={ROUTES.learn} replace /> }]),
       { path: ROUTES.progress, element: lazyPage(<ProgressPage />) },
       { path: ROUTES.history, element: lazyPage(<HistoryPage />) },
+      { path: ROUTES.leaderboard, element: lazyPage(<LeaderboardPage />) },
       { path: ROUTES.settings, element: lazyPage(<SettingsPage />) },
       { path: ROUTES.signIn, element: lazyPage(<SignInPage />) },
       { path: ROUTES.authCallback, element: lazyPage(<AuthCallbackPage />) },

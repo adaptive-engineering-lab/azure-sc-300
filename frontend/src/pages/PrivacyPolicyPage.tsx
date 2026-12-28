@@ -7,7 +7,7 @@ export default function PrivacyPolicyPage() {
     <article className="mx-auto w-full max-w-2xl prose-sm">
       <header className="mb-6">
         <h1 className="text-2xl font-bold">Privacy Policy</h1>
-        <p className="mt-1 text-xs text-fg-muted">Last updated: 2026-08-06</p>
+        <p className="mt-1 text-xs text-fg-muted">Last updated: 2026-12-28</p>
       </header>
 
       <Section title="1. Who we are">
@@ -101,7 +101,13 @@ export default function PrivacyPolicyPage() {
 
       <Section title="5. Who else can access it">
         <p>
-          Only the Service operator(s) and our infrastructure providers
+          If you turn on the leaderboard in Settings (it is off by default),
+          other signed-in users who have also turned it on can see your display
+          name, your total score and the number of quizzes you have taken. Turn
+          it off at any time to be removed.
+        </p>
+        <p className="mt-2">
+          Otherwise, only the Service operator(s) and our infrastructure providers
           (Supabase, Stripe, Vercel) have access to your data, each under
           their own contractual confidentiality and security obligations. We
           never give your data to a third party for marketing, advertising,

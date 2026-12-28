@@ -113,9 +113,14 @@ export default function ProgressPage() {
             <span className="text-fg-muted">{formatRelative(sessions[0].completedAt)}</span>
           </p>
           {user && (
+            <>
             <Link to={ROUTES.history} className="mt-2 inline-block text-sm text-accent underline">
               View quiz history →
             </Link>
+            <Link to={ROUTES.leaderboard} className="ml-4 mt-2 inline-block text-sm text-accent underline">
+              View leaderboard →
+            </Link>
+            </>
           )}
         </div>
       )}
