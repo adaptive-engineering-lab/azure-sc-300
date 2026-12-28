@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "477f1755-756d-5be9-8063-0e1e862d223b",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A marketing lead must change the logo and background on your sign-in page. You must grant the least privilege. Which role should you assign?",
+      "options": {
+        "A": "Global Administrator",
+        "B": "Organizational Branding Administrator",
+        "C": "User Administrator",
+        "D": "Application Administrator"
+      },
+      "correct": "B",
+      "explanation": "It is the minimum role for company branding. A: far more privilege than needed. C: manages users and groups. D: manages applications. Source: Configure your company branding"
+    }
+  },
+  {
+    "id": "27cbb6dd-ae90-521f-a33a-4b104773ca8a",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Your tenant has only Microsoft Entra ID Free and no Microsoft 365 or SharePoint subscriptions. You need to add custom sign-in branding. What do you need?",
+      "options": {
+        "A": "Security defaults turned on in the tenant",
+        "B": "The Organizational Branding Administrator role",
+        "C": "A verified custom domain in the tenant",
+        "D": "A Microsoft Entra ID P1 licence"
+      },
+      "correct": "D",
+      "explanation": "Branding needs Entra ID P1 or P2, Microsoft 365 Business Standard or SharePoint Plan 1. A, C: neither provides the licence. B: a role grants permission, not a licence. Source: Configure your company branding"
+    }
+  },
+  {
+    "id": "3e268fc0-4773-5622-b080-82e9464e0a7a",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A designer sends you a 1920x1080 JPG of 900 KB to use as the sign-in background. What should you do?",
+      "options": {
+        "A": "Compress the image to no more than 300 KB",
+        "B": "Convert it to a PNG and keep the same size",
+        "C": "Resize the image to 245x36 pixels",
+        "D": "Host the image at an external URL"
+      },
+      "correct": "A",
+      "explanation": "The background image limit is 300 KB at 1920x1080. B: the file would still be too large. C: that is the banner logo size. D: an upload is required; external URLs aren't supported for the sign-in experience. Source: Configure your company branding"
+    }
+  },
+  {
+    "id": "6717a077-3c86-577b-892b-2f14ab276549",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You are a Global Administrator. You can't see an Azure subscription in your tenant and must grant a colleague access to it. What should you do first?",
+      "options": {
+        "A": "Assign yourself the Privileged Role Administrator role",
+        "B": "Assign yourself Owner from Entra Roles & admins",
+        "C": "Turn on Access management for Azure resources",
+        "D": "Create a custom Entra role for the subscription"
+      },
+      "correct": "C",
+      "explanation": "It grants you User Access Administrator at root scope. Remove it when you have finished. A: manages Entra roles, not Azure access. B: Owner is an Azure role and isn't assigned there. D: Entra roles don't grant access to subscriptions. Source: Elevate access to manage all Azure subscriptions and management groups"
+    }
+  },
+  {
+    "id": "23313dd1-53f1-518b-a896-13077f447b3a",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An administrator must update the tenant's global privacy contact and privacy statement URL. Which is the least privileged role?",
+      "options": {
+        "A": "Billing Administrator",
+        "B": "Global Reader",
+        "C": "User Administrator",
+        "D": "Domain Name Administrator"
+      },
+      "correct": "A",
+      "explanation": "Billing Administrator is the listed least privileged role, despite its name. B: read-only. C: manages users and groups. D: manages domains. Source: Least privileged roles by task"
+    }
+  },
+  {
+    "id": "d614d0ba-4fac-56d3-941b-918360728f82",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You need to create a custom role that updates credentials on app registrations. Which role and licence are the minimum?",
+      "options": {
+        "A": "Application Administrator and Entra ID P1",
+        "B": "Privileged Role Administrator and Entra ID P1",
+        "C": "Privileged Role Administrator and Entra ID Free",
+        "D": "User Administrator and Entra ID P2"
+      },
+      "correct": "B",
+      "explanation": "Custom roles need P1 or P2, and Privileged Role Administrator creates them. A: manages apps but can't create roles. C: Free doesn't include custom roles. D: wrong role, and P2 isn't required. Source: Create a custom role"
+    }
+  },
+  {
+    "id": "7c43b286-6826-5ebe-97ce-e2273cf515d6",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Engineers must activate an admin role only when they need it. They must not hold it permanently. What should you use?",
+      "options": {
+        "A": "An active assignment, with Entra ID P1",
+        "B": "An administrative unit assignment, with Entra ID P1",
+        "C": "A custom role assignment, with Entra ID P1",
+        "D": "An eligible assignment in PIM, with Entra ID P2"
+      },
+      "correct": "D",
+      "explanation": "PIM eligibility gives just-in-time activation and needs P2 here. A: the role stays active. B: limits scope, not time. C: limits permissions, not time. Source: Assign Microsoft Entra roles"
+    }
+  },
+  {
+    "id": "f6fec76a-619d-5587-80f4-f03a96e064f8",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Regional support staff must reset passwords for non-administrators in the Research department only. What should you do?",
+      "options": {
+        "A": "Put Research users in a security group and assign Helpdesk Administrator for the tenant",
+        "B": "Put Research users in a dynamic group and assign User Administrator for the tenant",
+        "C": "Put Research users in an administrative unit and assign Helpdesk Administrator for that unit",
+        "D": "Put Research users in an administrative unit and assign Helpdesk Administrator for the tenant"
+      },
+      "correct": "C",
+      "explanation": "The administrative unit limits the role to its member users. A, B: a tenant-wide role covers every department, and a group doesn't limit scope. D: the unit has no effect on a tenant-wide assignment. Licence: P1 for each scoped administrator. Source: Administrative units"
+    }
+  },
+  {
+    "id": "0ca771f8-1175-5e08-b475-031f8f214d8d",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You add the Sales group to an administrative unit. A User Administrator scoped to that unit can't reset the members' passwords. Why?",
+      "options": {
+        "A": "Scoped password resets need Entra ID P2",
+        "B": "The unit holds the group but not its members",
+        "C": "Password resets need Authentication Policy Administrator",
+        "D": "Administrative units can't contain groups"
+      },
+      "correct": "B",
+      "explanation": "Group members must be added to the unit directly. A: P1 is enough. C: that role manages authentication method policy. D: units can contain users, groups and devices. Source: Administrative units"
+    }
+  },
+  {
+    "id": "37125f75-3b3e-56aa-b861-7ef8333df569",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An administrative unit has assigned membership, 3 scoped administrators and 200 users. What is the minimum licensing for the unit?",
+      "options": {
+        "A": "P1 for the 3 administrators and Free for the 200 users",
+        "B": "P1 for the 3 administrators and P1 for the 200 users",
+        "C": "P2 for the 3 administrators and Free for the 200 users",
+        "D": "Free for the 3 administrators and P1 for the 200 users"
+      },
+      "correct": "A",
+      "explanation": "Scoped administrators need P1; assigned members need only Free. B: members would need P1 only with dynamic membership. C: P2 isn't required. D: the requirement is reversed. Source: Administrative units"
+    }
+  },
+  {
+    "id": "e9c58f77-6129-58a2-97e1-ad28984f7a33",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You assign a role over an administrative unit with New-MgRoleManagementDirectoryRoleAssignment. Which value should you pass to -DirectoryScopeId?",
+      "options": {
+        "A": "/",
+        "B": "/<unit-id>",
+        "C": "/groups/<unit-id>",
+        "D": "/administrativeUnits/<unit-id>"
+      },
+      "correct": "D",
+      "explanation": "This scopes the role to the unit's members. A: the whole tenant. B: the unit object itself, not its members. C: not the administrative unit scope format. Source: Assign Microsoft Entra roles"
+    }
+  },
+  {
+    "id": "1247a40b-6100-51e7-be3d-134aafe1398b",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Users must not register applications, except one developer. You must grant the least privilege. What should you do?",
+      "options": {
+        "A": "Set Users can register applications to No and assign Application Administrator",
+        "B": "Set Users can register applications to Yes and assign Application Developer",
+        "C": "Set Users can register applications to No and assign Application Developer",
+        "D": "Set Restrict access to the admin portal to Yes and assign Application Developer"
+      },
+      "correct": "C",
+      "explanation": "Turning the default off and granting Application Developer restores it for one person. A: too much privilege. B: everyone can still register apps. D: the portal setting doesn't stop registration. Source: Default user permissions"
+    }
+  },
+  {
+    "id": "3a35b87f-92ba-5a3b-ad68-c1e1473e121b",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A team must manage all app registrations and enterprise apps, but not Application Proxy. Which role should you assign?",
+      "options": {
+        "A": "Application Administrator",
+        "B": "Application Developer",
+        "C": "Cloud Application Administrator",
+        "D": "Hybrid Identity Administrator"
+      },
+      "correct": "C",
+      "explanation": "It matches Application Administrator without Application Proxy. A: includes Application Proxy. B: only creates registrations. D: manages hybrid identity. Source: Configure delegation by using administrative units"
+    }
+  },
+  {
+    "id": "1570d407-fb86-5020-9e14-7ba7f8298260",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Megan must manage sign-on settings and user assignments for the Salesforce app only. What should you do?",
+      "options": {
+        "A": "Add Megan as an owner of the Salesforce enterprise app",
+        "B": "Assign Megan Cloud Application Administrator for the tenant",
+        "C": "Assign Megan Application Developer for the tenant",
+        "D": "Assign Megan Application Administrator for the tenant"
+      },
+      "correct": "A",
+      "explanation": "Ownership is limited to that one app. B, D: cover every app in the tenant. C: doesn't manage an existing app you don't own. Source: Default user permissions"
+    }
+  },
+  {
+    "id": "0a7b756d-229e-534a-b5a3-700ff7b467c3",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You must block non-administrators from Azure management tools, including PowerShell. What should you do?",
+      "options": {
+        "A": "Set Restrict access to Microsoft Entra administration portal to Yes",
+        "B": "Create a Conditional Access policy for Windows Azure Service Management API",
+        "C": "Set Users can register applications to No in user settings",
+        "D": "Set guest user access to the most restrictive option"
+      },
+      "correct": "B",
+      "explanation": "Conditional Access enforces the block across Azure management endpoints (needs P1). A: only adds friction and doesn't block PowerShell. C: controls app registration. D: affects guests' directory permissions. Source: Default user permissions"
+    }
+  },
+  {
+    "id": "843e9863-681f-5fbc-a8b2-6890f9213e94",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An administrator must add and verify a new custom domain. Which is the least privileged role?",
+      "options": {
+        "A": "Global Administrator",
+        "B": "Hybrid Identity Administrator",
+        "C": "User Administrator",
+        "D": "Domain Name Administrator"
+      },
+      "correct": "D",
+      "explanation": "It is the least privileged role for managing domains. A: too much privilege. B: manages hybrid identity. C: manages users and groups. Source: Manage custom domain names"
+    }
+  },
+  {
+    "id": "81c0766f-85f2-599a-a9a5-95aafb25e1d5",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "contoso.com is verified in your tenant. You need to add europe.contoso.com to the same tenant. What should you do?",
+      "options": {
+        "A": "Add the subdomain, which is verified automatically",
+        "B": "Add the subdomain, then create a new TXT record",
+        "C": "Federate contoso.com, then add the subdomain",
+        "D": "Add the subdomain, then make it the primary domain"
+      },
+      "correct": "A",
+      "explanation": "A subdomain of a verified root in the same tenant is verified automatically. B: a TXT record is needed when a different tenant verifies the subdomain. C: federation isn't needed. D: primary status is unrelated. Source: Manage custom domain names"
+    }
+  },
+  {
+    "id": "6402dd8b-c4c3-5226-96bb-a20ad5f9925f",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You are signed in as admin@contoso.com and can't delete contoso.com. It isn't primary, and no other objects use it. What should you do?",
+      "options": {
+        "A": "Make contoso.com the primary domain first",
+        "B": "Remove the TXT record at the DNS registrar",
+        "C": "Sign in with an onmicrosoft.com admin account",
+        "D": "Assign your current account Global Administrator"
+      },
+      "correct": "C",
+      "explanation": "Your own sign-in name references the domain you are deleting. A: a primary domain can't be deleted. B: doesn't remove the reference. D: a role doesn't change your user name. Source: Manage custom domain names"
+    }
+  },
+  {
+    "id": "21478149-3ac9-5fb3-9f5f-b4e84f8632d7",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Your company moves its headquarters abroad. You need to change the tenant's Country or region. What is true?",
+      "options": {
+        "A": "A Billing Administrator can edit it in Properties",
+        "B": "It can be changed only with Microsoft Graph PowerShell",
+        "C": "It updates when you change the primary domain",
+        "D": "It can't be changed after the tenant is created"
+      },
+      "correct": "D",
+      "explanation": "Country or region is fixed at tenant creation. A, B: no role or tool changes it. C: domains don't affect it. Source: Exercise - setting tenant-wide properties"
+    }
+  },
+  {
+    "id": "1d803084-65d4-5e2e-8e7d-d8e8ef2b1ef5",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement initial configuration of Microsoft Entra ID",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-initial-configuration-of-microsoft-entra-id",
+      "level-2",
+      "order:1",
+      "module:implement-initial-configuration-of-azure-active-directory",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Security defaults are on. You have Entra ID P1. Meeting room devices need device code flow, which must stay blocked for everyone else. What should you do?",
+      "options": {
+        "A": "Add the devices to an exclusion list in security defaults",
+        "B": "Turn off security defaults and use Conditional Access",
+        "C": "Keep security defaults on and add a Conditional Access policy",
+        "D": "Keep security defaults on and turn off per-user MFA"
+      },
+      "correct": "B",
+      "explanation": "Security defaults can't be customised; Conditional Access allows targeted exceptions. A: there is no exclusion list. C: Conditional Access replaces security defaults, which must be turned off. D: per-user MFA doesn't control device code flow. After turning defaults off, enable replacement policies straight away. Source: Security defaults"
+    }
+  },
+  {
+    "id": "5dd6dc0b-d6b1-5cd4-b65c-375d087c90da",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You must synchronise users from several disconnected AD forests to Entra ID. You want a lightweight, cloud-managed agent. What should you use?",
+      "options": {
+        "A": "Microsoft Entra Connect Sync",
+        "B": "SCIM provisioning to an application",
+        "C": "Microsoft Entra Cloud Sync",
+        "D": "Microsoft Entra Domain Services"
+      },
+      "correct": "C",
+      "explanation": "Cloud Sync uses a lightweight cloud-managed agent and supports disconnected forests. A: heavier, for complex scenarios. B: provisions applications. D: a managed domain, not a sync tool. Source: Create, configure, and manage users"
+    }
+  },
+  {
+    "id": "5fcafc87-4fb7-573f-856c-88c466931562",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Your HR system has no SCIM endpoint. A script can export its records, and those records must create users automatically. What should you use?",
+      "options": {
+        "A": "API-driven inbound provisioning",
+        "B": "Dynamic membership groups",
+        "C": "Group-based licensing",
+        "D": "B2B collaboration invitations"
+      },
+      "correct": "A",
+      "explanation": "A script can send records to the provisioning API. B: groups existing users. C: assigns licences. D: invites external users. Source: Explore automatic user creation"
+    }
+  },
+  {
+    "id": "6d9567b5-1f6b-5008-b547-9dc9bb6dd861",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A help desk lead must restore a user deleted 10 days ago. You must grant the least privilege. Which role should you assign?",
+      "options": {
+        "A": "Global Administrator",
+        "B": "Helpdesk Administrator",
+        "C": "License Administrator",
+        "D": "User Administrator"
+      },
+      "correct": "D",
+      "explanation": "User Administrator is the minimum listed role for restoring users. A: too much privilege. B, C: don't restore deleted users. Source: Restore or remove a recently deleted user"
+    }
+  },
+  {
+    "id": "a675b44b-f910-5d64-9d89-c8728716a965",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A cloud-only user was deleted 35 days ago and now needs access again. What should you do?",
+      "options": {
+        "A": "Restore the user from Deleted users",
+        "B": "Create a new user and reconfigure it",
+        "C": "Ask Microsoft Support to restore the user",
+        "D": "Restore the user with Graph PowerShell"
+      },
+      "correct": "B",
+      "explanation": "After 30 days the user is permanently deleted. A, C, D: nobody can restore a permanently deleted user. Source: Restore or remove a recently deleted user"
+    }
+  },
+  {
+    "id": "f0df9f82-2a1f-5e60-957e-d2d0aa01470e",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You delete a synchronised user in Entra ID. The account reappears after the next sync. What should you do to remove it for good?",
+      "options": {
+        "A": "Permanently delete the user again in Entra ID",
+        "B": "Remove the user from the source in on-premises AD",
+        "C": "Remove all the user's licences in Entra ID",
+        "D": "Turn on the usage location for the user"
+      },
+      "correct": "B",
+      "explanation": "On-premises AD is the source of authority. A: the sync can bring the user back while it exists on-premises. C, D: don't affect synchronisation. Source: Restore or remove a recently deleted user"
+    }
+  },
+  {
+    "id": "4bc5936a-c2b2-51aa-a2c7-8a1d7eff382c",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Dynamic group A has 600 users and dynamic group B has 500. 200 users are in both. How many Entra ID P1 licences do you need at minimum?",
+      "options": {
+        "A": "1,100",
+        "B": "600",
+        "C": "500",
+        "D": "900"
+      },
+      "correct": "D",
+      "explanation": "Count unique users: 600 + 500 − 200 = 900. A: counts the overlap twice. B, C: cover only one group's size. The licences needn't be assigned, but the tenant must own them. Source: Dynamic membership rules"
+    }
+  },
+  {
+    "id": "4b356185-c0ad-5d0f-a12a-f1a16faba39d",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A dynamic group must contain US users in either Sales or Marketing. Which rule should you use?",
+      "options": {
+        "A": "(user.department -eq \"Sales\" -or user.department -eq \"Marketing\") -and user.country -eq \"US\"",
+        "B": "user.department -eq \"Sales\" -or user.department -eq \"Marketing\" -and user.country -eq \"US\"",
+        "C": "(user.department -eq \"Sales\" -and user.department -eq \"Marketing\") -and user.country -eq \"US\"",
+        "D": "(user.department -eq \"Sales\" -or user.department -eq \"Marketing\") -or user.country -eq \"US\""
+      },
+      "correct": "A",
+      "explanation": "The brackets evaluate the departments first. B: -and binds first, so all Sales users are included. C: one department value can't equal both. D: includes every US user. Source: Dynamic membership rules"
+    }
+  },
+  {
+    "id": "1d615845-965a-5219-bda8-5cd5a0f38ad4",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A dynamic group must contain every member user and no guests. Which rule should you use?",
+      "options": {
+        "A": "user.objectId -ne null",
+        "B": "(user.objectId -ne null) -or (user.userType -eq \"Member\")",
+        "C": "(user.objectId -ne null) -and (user.userType -eq \"Member\")",
+        "D": "(user.accountEnabled -eq true) -and (user.userType -ne \"Member\")"
+      },
+      "correct": "C",
+      "explanation": "It selects all users, then keeps only members. A, B: include guests. D: selects non-members. Source: Dynamic membership rules"
+    }
+  },
+  {
+    "id": "fd846323-a69d-5d71-ad58-80155bfba005",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A dynamic device group must contain only Microsoft Entra joined devices. Which rule should you use?",
+      "options": {
+        "A": "device.deviceTrustType -eq \"ServerAD\"",
+        "B": "device.deviceTrustType -eq \"Workplace\"",
+        "C": "device.deviceOwnership -eq \"Company\"",
+        "D": "device.deviceTrustType -eq \"AzureAD\""
+      },
+      "correct": "D",
+      "explanation": "AzureAD means Microsoft Entra joined. A: hybrid joined. B: registered. C: ownership, not join type. Source: Dynamic membership rules"
+    }
+  },
+  {
+    "id": "316448b8-90ea-5221-94d4-0b4347f9c139",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You need a group that adds devices automatically, for use in Conditional Access. What should you create?",
+      "options": {
+        "A": "A Microsoft 365 group with dynamic device membership",
+        "B": "A security group with dynamic device membership",
+        "C": "A security group with dynamic user membership",
+        "D": "A Microsoft 365 group with assigned membership"
+      },
+      "correct": "B",
+      "explanation": "Only security groups can hold devices. A: Microsoft 365 groups contain only users. C: adds users. D: isn't automatic and can't hold devices. Source: Dynamic membership rules"
+    }
+  },
+  {
+    "id": "93f0c806-3b51-5d79-990a-160fc2a60f5e",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A project team needs a shared mailbox, calendar and SharePoint site, and includes external partners. What should you create?",
+      "options": {
+        "A": "A Microsoft 365 group",
+        "B": "A security group",
+        "C": "An administrative unit",
+        "D": "A dynamic device group"
+      },
+      "correct": "A",
+      "explanation": "Microsoft 365 groups provide the collaboration resources and allow external members. B: manages access only. C: scopes administration. D: groups devices. Source: Create, configure, and manage groups"
+    }
+  },
+  {
+    "id": "a655ada1-2d43-5c07-ba09-f940283b021d",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Staff use personal phones to read work email. They keep signing in to the phones with their own accounts. Which device identity applies?",
+      "options": {
+        "A": "Microsoft Entra joined",
+        "B": "Microsoft Entra hybrid joined",
+        "C": "Microsoft Entra registered",
+        "D": "On-premises AD domain joined"
+      },
+      "correct": "C",
+      "explanation": "Registration is for personal and mobile devices. A, B: require an organisational account to sign in to the device. D: not for personal phones. Source: Configure and manage device registration"
+    }
+  },
+  {
+    "id": "b882aa32-57d2-577f-ac90-5bdc14689133",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Company laptops are joined to on-premises AD. You must keep Group Policy and Win32 apps that use AD machine authentication, and add cloud SSO. What should you configure?",
+      "options": {
+        "A": "Microsoft Entra hybrid join",
+        "B": "Microsoft Entra join",
+        "C": "Microsoft Entra registration",
+        "D": "Microsoft Entra Domain Services"
+      },
+      "correct": "A",
+      "explanation": "Hybrid join keeps the AD join and adds Entra ID. B: moves away from the AD join. C: for personal devices. D: a managed domain, not a device identity option. Source: Configure and manage device registration"
+    }
+  },
+  {
+    "id": "ce577294-387e-55bb-96d8-fa4fca68d092",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A cloud-only company is deploying new company-owned Windows 11 Pro laptops. Users must sign in with their work accounts. What should you use?",
+      "options": {
+        "A": "Microsoft Entra registration",
+        "B": "Microsoft Entra hybrid join",
+        "C": "On-premises AD domain join",
+        "D": "Microsoft Entra join"
+      },
+      "correct": "D",
+      "explanation": "Entra join suits company-owned devices in a cloud-only organisation. A: the work account isn't required at device sign-in. B, C: need on-premises AD. Source: Configure and manage device registration"
+    }
+  },
+  {
+    "id": "1caa4efa-5e8d-556f-b43a-e8bf2698e252",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An operations user must assign product licences to groups. You must grant the least privilege. Which role should you assign?",
+      "options": {
+        "A": "Global Administrator",
+        "B": "User Administrator",
+        "C": "License Administrator",
+        "D": "Billing Administrator"
+      },
+      "correct": "C",
+      "explanation": "It is the least privileged role for licence assignment. A, B: broader than needed. D: handles purchases and subscriptions. Sources: Assign or unassign licenses to a group, Least privileged roles by task"
+    }
+  },
+  {
+    "id": "4cf30f48-7c00-5ad4-beeb-052b579bab60",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You assign a licence to group All-Staff, which contains only other groups. Users in those groups receive nothing. What should you do?",
+      "options": {
+        "A": "Reprocess the licence on All-Staff",
+        "B": "Assign the licence to each child group",
+        "C": "Make All-Staff a mail-enabled group",
+        "D": "Wait 30 days for nested processing"
+      },
+      "correct": "B",
+      "explanation": "Group-based licensing doesn't process nested members. A, D: reprocessing or waiting doesn't change this. C: group type doesn't add nesting support. Source: Assign or unassign licenses to a group"
+    }
+  },
+  {
+    "id": "6dfe7d0d-d764-5b65-b7c6-0e7a63abe66b",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A user has Office 365 E1 assigned directly. Group assignment of Office 365 E3 fails with conflicting service plans. All E3 services are needed. What should you do?",
+      "options": {
+        "A": "Buy more Office 365 E3 licences",
+        "B": "Change the user's usage location",
+        "C": "Reprocess the group without other changes",
+        "D": "Remove the direct E1 licence from the user"
+      },
+      "correct": "D",
+      "explanation": "It removes the conflict and leaves E3 from the group. A: the problem isn't quantity. B: location isn't the error. C: the conflict remains. Source: Assign or unassign licenses to a group"
+    }
+  },
+  {
+    "id": "153a84ad-d81d-5057-99b3-377fd8d07050",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A user with no usage location joins a licensed group. Which location does group-based licensing use?",
+      "options": {
+        "A": "The location of the administrator",
+        "B": "The location in the user's last sign-in",
+        "C": "The location of the directory",
+        "D": "No location, so it always fails"
+      },
+      "correct": "C",
+      "explanation": "The user inherits the directory's location. A, B: not used. D: assignment can fail only if the service isn't allowed in that location. Source: Assign or unassign licenses to a group"
+    }
+  },
+  {
+    "id": "99add893-bee7-55b4-b953-5283c2cba5ed",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You must store each employee's salary band on their user object. Only specifically delegated admins may read it. What should you use?",
+      "options": {
+        "A": "A directory extension attribute",
+        "B": "A custom security attribute",
+        "C": "A dynamic group for each salary band",
+        "D": "An on-premises extensionAttribute"
+      },
+      "correct": "B",
+      "explanation": "Custom security attributes have their own permissions and suit sensitive data. No extra licence is needed. A, D: readable by anyone who can read the object. C: reveals the band through group membership. Source: What are custom security attributes?"
+    }
+  },
+  {
+    "id": "42606445-6281-5ff9-a607-06bb5fada8a2",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Create, configure, and manage identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "create-configure-and-manage-identities",
+      "level-2",
+      "order:2",
+      "module:create-configure-manage-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A Global Administrator can't assign a custom security attribute value to users. Which role should you assign to the administrator?",
+      "options": {
+        "A": "Attribute Assignment Administrator",
+        "B": "Attribute Definition Administrator",
+        "C": "Privileged Role Administrator",
+        "D": "User Administrator"
+      },
+      "correct": "A",
+      "explanation": "Global Administrator has no such permission by default. B: defines attributes. C: can assign the role to others but doesn't itself assign values. D: doesn't include these permissions. Source: What are custom security attributes?"
+    }
+  },
+  {
+    "id": "44763473-b61e-52f1-8d1d-130b853b4cb6",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Your tenant allows only users in specific admin roles to invite guests. A project lead must be able to invite partners. You need to follow least privilege. Which role should you assign?",
+      "options": {
+        "A": "User Administrator",
+        "B": "Guest Inviter",
+        "C": "External Identity Provider Administrator",
+        "D": "Global Administrator"
+      },
+      "correct": "B",
+      "explanation": "It grants the ability to invite guests without a broader administrator role. A: It can invite, but it also manages users and groups. C: It manages identity providers and related external settings, which is more than inviting. D: It is highly privileged and far exceeds the need. Source: Configure external collaboration settings for B2B"
+    }
+  },
+  {
+    "id": "22a67150-8a06-52fa-9c4f-bf713434ce38",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Guests in your tenant are inviting other external people. Employees without admin roles must still be able to invite. Which guest invite setting should you choose?",
+      "options": {
+        "A": "Anyone in the organization can invite, including guests and non-admins",
+        "B": "Only users assigned to specific admin roles can invite",
+        "C": "No one in the organization can invite, including admins",
+        "D": "Member users and users assigned to specific admin roles can invite"
+      },
+      "correct": "D",
+      "explanation": "Members keep the ability to invite, and ordinary guests lose it. A: This is the default and lets guests carry on inviting. B: This also stops ordinary employees. C: This stops all invitations. Source: Configure external collaboration settings for B2B"
+    }
+  },
+  {
+    "id": "beb3d9ee-9103-5bb4-8485-9f03fd67601e",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A security review requires that guests can see only their own profile, and no groups or group memberships. What should you configure?",
+      "options": {
+        "A": "Guest user access: restricted to their own directory objects",
+        "B": "Guest user access: limited access to directory objects",
+        "C": "Guest user access: same access as members",
+        "D": "Guest invite settings: only specific admin roles can invite"
+      },
+      "correct": "A",
+      "explanation": "This is the most restrictive guest permission level. B: This is the default, and guests can still see membership of non-hidden groups. C: This is the most permissive level. D: This controls who invites, not what guests can see. Source: Configure external collaboration settings for B2B"
+    }
+  },
+  {
+    "id": "9b7fca23-4beb-5381-8784-1924c4fb7a2c",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Your organisation works with many partners but must not send invitations to gmail.com or outlook.com addresses. You want the least upkeep. What should you configure?",
+      "options": {
+        "A": "An allow list under collaboration restrictions",
+        "B": "An outbound block in cross-tenant access settings",
+        "C": "A deny list under collaboration restrictions",
+        "D": "A sign-up user flow without those providers"
+      },
+      "correct": "C",
+      "explanation": "It blocks the named domains and leaves every other domain open. A: You would have to add and maintain every partner domain. B: Outbound settings govern your users reaching other Microsoft Entra organisations. D: A user flow controls self-service sign-up, not which addresses can be invited. Source: Allow or block B2B collaboration with organizations"
+    }
+  },
+  {
+    "id": "dc71bd1a-81c2-51cb-a82a-6bb63e3920e5",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A guest from fabrikam.com redeemed an invitation last month. Another has an invitation still pending. You now add fabrikam.com to the deny list. What happens?",
+      "options": {
+        "A": "Both guests are blocked from signing in",
+        "B": "Both guests can still sign in and redeem",
+        "C": "The redeemed guest is unaffected, and the pending redemption fails",
+        "D": "The redeemed guest is deleted, and the pending invitation remains"
+      },
+      "correct": "C",
+      "explanation": "The list does not apply to users who already redeemed, but it stops a pending redemption. A: Redeemed users are not affected by the list. B: A pending invitation for a blocked domain fails at redemption. D: The list does not delete user objects. Source: Allow or block B2B collaboration with organizations"
+    }
+  },
+  {
+    "id": "c5838ec2-4e2e-56ac-aaa0-e62fcf1b2fc5",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You plan to bulk invite 200 partner users with the CSV template. Which two values are required for each row?",
+      "options": {
+        "A": "Email address to invite and redirection URL",
+        "B": "Display name and user principal name",
+        "C": "Email address to invite and customised message",
+        "D": "Redirection URL and first name"
+      },
+      "correct": "A",
+      "explanation": "These are the two required columns. B: The UPN is generated for guests, and these are not the required pair. C: The message is optional. D: Without an email address there is nobody to invite. Source: Tutorial: Bulk invite B2B collaboration users"
+    }
+  },
+  {
+    "id": "cd28b2eb-f1d9-5ba2-b1c5-5183f963b495",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "After a bulk invite, you need to list every guest account with Microsoft Graph PowerShell. Which command should you run?",
+      "options": {
+        "A": "Get-MgUser -Filter \"creationType eq 'Guest'\"",
+        "B": "Get-MgGroup -Filter \"userType eq 'Guest'\"",
+        "C": "Get-MgDirectoryRole -Filter \"displayName eq 'Guest'\"",
+        "D": "Get-MgUser -Filter \"userType eq 'Guest'\""
+      },
+      "correct": "D",
+      "explanation": "It filters users on the property that marks them as guests. A: Guests are identified by userType, not creationType. B: This queries groups, not users. C: Guest is a user type, not a directory role. Source: Tutorial: Bulk invite B2B collaboration users"
+    }
+  },
+  {
+    "id": "ca8de39e-705a-50e2-afe2-804ce636e4c2",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You invite a consultant who has no Microsoft Entra account and no Microsoft account. You have no federation for their domain, and default external settings apply. How will they authenticate?",
+      "options": {
+        "A": "With a new password created in your tenant",
+        "B": "With an email one-time passcode",
+        "C": "With an unmanaged Microsoft Entra account",
+        "D": "With a SAML token issued by your tenant"
+      },
+      "correct": "B",
+      "explanation": "It is on by default and is the fallback when no other method applies. A: Guests are not given a password in your tenant. C: Unmanaged accounts can no longer be used for redemption. D: SAML federation relies on the partner's identity provider, and none is configured. Source: Email one-time passcode authentication for B2B guest users"
+    }
+  },
+  {
+    "id": "1941899a-855c-5a55-8a3a-66a2d803130b",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You turned off email one-time passcode. Guests who previously signed in that way can no longer sign in, and the feature must stay off. What should you do?",
+      "options": {
+        "A": "Reset each affected guest's redemption status",
+        "B": "Reset each affected guest's password",
+        "C": "Revoke each affected guest's sessions",
+        "D": "Change each affected guest's UserType to Member"
+      },
+      "correct": "A",
+      "explanation": "They can then redeem again with another method, and keep the same user object. B: Guest credentials are not held as passwords in your tenant. C: This forces a new sign-in but keeps the same authentication method. D: UserType does not decide how a user authenticates. Source: Email one-time passcode authentication for B2B guest users"
+    }
+  },
+  {
+    "id": "baba6b0c-a01c-5894-afb5-5ded6eeaeed6",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An administrator must add a partner's SAML identity provider to your tenant. You need to follow least privilege. Which role should you assign?",
+      "options": {
+        "A": "Guest Inviter",
+        "B": "User Administrator",
+        "C": "Global Administrator",
+        "D": "External Identity Provider Administrator"
+      },
+      "correct": "D",
+      "explanation": "It is the documented minimum role for configuring SAML/WS-Fed federation. A: It only allows invitations. B: It manages users and groups, not identity providers. C: It works but is far more privileged than needed. Source: Add federation with SAML/WS-Fed identity providers"
+    }
+  },
+  {
+    "id": "aba592df-ed38-5539-82ff-0587ba7ffdd2",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You configure SAML federation for fabrikam.com. The partner's passive authentication URL is on a different domain, sts.example.net. What must happen for federation to work?",
+      "options": {
+        "A": "Contoso verifies fabrikam.com as a custom domain",
+        "B": "Fabrikam creates a Microsoft Entra tenant for the domain",
+        "C": "Fabrikam adds a DNS TXT record naming the authentication URL",
+        "D": "Contoso adds sts.example.net to the collaboration allow list"
+      },
+      "correct": "C",
+      "explanation": "A TXT record is required when the URL does not match the target domain. A: You cannot claim the partner's domain, and federation does not require it. B: The point of this federation is to use their existing provider. D: The allow list controls invitations, not federation trust. Source: Add federation with SAML/WS-Fed identity providers"
+    }
+  },
+  {
+    "id": "33313668-793e-52d8-bbd9-45f644c1f030",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Customers must be able to use their Facebook accounts to access an app in your workforce tenant. What should you set up?",
+      "options": {
+        "A": "Bulk invitations to the customers' Facebook emails",
+        "B": "A self-service sign-up user flow with Facebook",
+        "C": "SAML federation with Facebook's sign-in domain",
+        "D": "A cross-tenant access entry for Facebook"
+      },
+      "correct": "B",
+      "explanation": "Facebook works only through self-service sign-up, not invitation redemption. A: Invitations cannot be redeemed with a Facebook account. C: Facebook is added as a social provider with an app ID and secret. D: Cross-tenant access applies only to Microsoft Entra organisations. Source: Configure identity providers"
+    }
+  },
+  {
+    "id": "b9585d32-fc01-5ef6-8617-01f0266a0118",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Guests from Fabrikam, a Microsoft Entra organisation, complete MFA at home and are then prompted again in your tenant. Only Fabrikam's MFA should be accepted. What should you configure?",
+      "options": {
+        "A": "Inbound trust settings in the default settings",
+        "B": "Outbound access settings for Fabrikam",
+        "C": "A Conditional Access exclusion for guest users",
+        "D": "Inbound trust settings for Fabrikam"
+      },
+      "correct": "D",
+      "explanation": "Trusting MFA for that organisation stops the second prompt. It needs Microsoft Entra ID P1. A: This would trust MFA from every external organisation. B: These control your users reaching Fabrikam. C: This removes the MFA requirement for all guests. Source: Overview: Cross-tenant access"
+    }
+  },
+  {
+    "id": "08956914-440d-5cd5-a24f-ee87da44a2fd",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Your users must be blocked from accessing resources in one particular external Microsoft Entra organisation. Other collaboration must continue. What should you change?",
+      "options": {
+        "A": "Outbound access settings for that organisation",
+        "B": "Inbound access settings for that organisation",
+        "C": "Default outbound access settings",
+        "D": "A deny list under collaboration restrictions"
+      },
+      "correct": "A",
+      "explanation": "Outbound settings govern your users' access, and organisational settings override the default. B: This controls their users reaching your resources. C: This would affect every organisation without custom settings. D: This stops your invitations to their domain, not your users accessing them. Source: Overview: Cross-tenant access"
+    }
+  },
+  {
+    "id": "947664d4-19b5-5fd5-8c24-d7157971acb6",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Users at Contoso and Litware need to work in Teams shared channels without guest accounts. What is required?",
+      "options": {
+        "A": "Contoso invites the Litware users as B2B guests",
+        "B": "Both organisations enable B2B direct connect for each other",
+        "C": "Only the channel owner's organisation enables inbound access",
+        "D": "Both organisations set up SAML federation with each other"
+      },
+      "correct": "B",
+      "explanation": "It needs mutual inbound and outbound configuration, as it is blocked by default. A: This creates guest accounts, which the requirement rules out. C: One side alone does not establish the mutual trust. D: Direct SAML federation between Entra tenants is not supported or recommended. Source: Overview: Cross-tenant access"
+    }
+  },
+  {
+    "id": "bfdc8f2c-6662-5e42-a3b1-133fad1d978a",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Contoso adds users to Fabrikam's tenant through B2B collaboration. Contoso users must not see the consent prompt. Where must automatic redemption be selected?",
+      "options": {
+        "A": "Fabrikam inbound only",
+        "B": "Contoso outbound only",
+        "C": "Contoso outbound and Fabrikam inbound",
+        "D": "Contoso inbound and Fabrikam outbound"
+      },
+      "correct": "C",
+      "explanation": "The prompt is suppressed only when both the source outbound and target inbound settings are selected. A: One side is not enough. B: One side is not enough. D: These are the wrong directions for Contoso users going into Fabrikam. Source: Overview: Cross-tenant access"
+    }
+  },
+  {
+    "id": "80cedeac-bf5d-5c46-b021-452c34416390",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A security engineer must change cross-tenant access settings. You need to use the least privileged suitable built-in role. Which role should you assign?",
+      "options": {
+        "A": "Security Administrator",
+        "B": "Global Administrator",
+        "C": "Guest Inviter",
+        "D": "Security Reader"
+      },
+      "correct": "A",
+      "explanation": "It is the documented minimum built-in role; a custom role is the other option. B: It is more privileged than needed. C: It only allows invitations. D: It can read but not change settings. Source: Overview: Cross-tenant access"
+    }
+  },
+  {
+    "id": "6d67bf93-83f3-53e1-af5b-77de9ee9ef72",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Users from a sister company in your wider group are B2B collaboration users. They must be treated as internal staff by policies that depend on user type. What should you do?",
+      "options": {
+        "A": "Delete them and create internal accounts",
+        "B": "Change their UserType to Member",
+        "C": "Assign them the Directory Readers role",
+        "D": "Reset their redemption status"
+      },
+      "correct": "B",
+      "explanation": "UserType describes the relationship to your organisation, and B2B users can be members. A: They would need new credentials, losing the point of B2B. C: A role does not change their user type. D: This changes how they redeem, not their user type. Source: Manage external user accounts in Microsoft Entra ID"
+    }
+  },
+  {
+    "id": "df2caf25-d5fe-57fc-912d-1c1307b08ba7",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A dynamic security group must contain all guest users. Which membership rule should you use? Assume the required Microsoft Entra ID P1 licensing is in place.",
+      "options": {
+        "A": "(user.objectId -ne null)",
+        "B": "(user.userType -ne \"Guest\")",
+        "C": "(user.userPrincipalName -contains \"Guest\")",
+        "D": "(user.userType -eq \"Guest\")"
+      },
+      "correct": "D",
+      "explanation": "It selects users by their userType property. A: This includes members as well as guests. B: This selects everyone who is not a guest. C: Guest UPNs carry #EXT#, not the word Guest, so this does not test user type. Source: Manage rules for dynamic membership groups"
+    }
+  },
+  {
+    "id": "9ff1b011-b66d-5bd9-b1ba-0a6ea103ed5a",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage external identities",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-external-identities",
+      "level-2",
+      "order:3",
+      "module:implement-manage-external-identities",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You need to set up Verified ID quickly without deploying Azure Key Vault. Your tenant has a registered custom domain. What should you do?",
+      "options": {
+        "A": "Run Advanced setup as an Authentication Policy Administrator",
+        "B": "Run Quick setup as a Guest Inviter",
+        "C": "Run Quick setup as an Authentication Policy Administrator",
+        "D": "Add Verified ID as a SAML identity provider"
+      },
+      "correct": "C",
+      "explanation": "Quick setup handles signing keys, the decentralised ID and domain verification. A: Advanced setup requires you to configure Azure Key Vault. B: That role cannot configure Verified ID. D: Verified ID is not configured as a federation provider. Source: Quick Microsoft Entra Verified ID setup"
+    }
+  },
+  {
+    "id": "71c1a594-806d-5c3e-b020-e3a72245484c",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A company wants hybrid sign-in with the least on-premises infrastructure to deploy and maintain. It has no special sign-in requirements. Which method should you use?",
+      "options": {
+        "A": "Pass-through authentication",
+        "B": "Federation with AD FS",
+        "C": "Password hash synchronization",
+        "D": "Federation with PingFederate"
+      },
+      "correct": "C",
+      "explanation": "It needs no extra on-premises servers beyond the sync tool. A: It needs agents on on-premises servers. B: It needs a server farm and proxies. D: It needs a separate federation server. Source: Choose the right authentication method for hybrid identity"
+    }
+  },
+  {
+    "id": "ca1cdfc6-2b21-5228-8d9c-ab3dfd646957",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Policy requires that disabled, locked-out and out-of-hours accounts are refused at the moment of sign-in. You want cloud authentication without a federation farm. Which method should you use?",
+      "options": {
+        "A": "Pass-through authentication",
+        "B": "Password hash synchronization",
+        "C": "Seamless single sign-on",
+        "D": "Federation with AD FS"
+      },
+      "correct": "A",
+      "explanation": "Agents validate each sign-in against Active Directory, so on-premises account policy applies immediately. B: Account state changes are not enforced immediately, and sign-in hours are not applied. C: It improves the sign-in experience and is not an authentication method on its own. D: It can enforce these, but it needs the farm the requirement rules out. Source: Choose the right authentication method for hybrid identity"
+    }
+  },
+  {
+    "id": "58187186-d2a7-5921-8c84-c37c1da87fc0",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You use federation, and ID Protection must report users with leaked credentials. You have Microsoft Entra ID P2. What should you also enable?",
+      "options": {
+        "A": "Seamless single sign-on",
+        "B": "Pass-through authentication",
+        "C": "Device writeback",
+        "D": "Password hash synchronization"
+      },
+      "correct": "D",
+      "explanation": "The leaked credentials report needs password hashes, whichever sign-in method is primary. A: It does not send password hashes, and does not apply to AD FS. B: Passwords stay on-premises, so there is nothing to compare. C: It supports device-based access for AD FS applications. Source: Choose the right authentication method for hybrid identity"
+    }
+  },
+  {
+    "id": "27c40ced-075e-5b00-b559-3315ce8d3ad8",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You use pass-through authentication with password hash synchronization as a backup. All on-premises agents fail. What must happen for users to sign in with the synced hashes?",
+      "options": {
+        "A": "Microsoft Entra ID switches to the hashes automatically",
+        "B": "You change the sign-in method with Microsoft Entra Connect",
+        "C": "The scheduler runs a full sync and switches the method",
+        "D": "Seamless SSO takes over password validation"
+      },
+      "correct": "B",
+      "explanation": "Failover is manual. A: There is no automatic failover. C: A sync cycle does not change the sign-in method. D: Seamless SSO does not replace the authentication method. Source: Choose the right authentication method for hybrid identity"
+    }
+  },
+  {
+    "id": "c2146abc-a739-584e-8dfc-caf664552eba",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You need pass-through authentication in production to stay available when one server is under maintenance and another fails. What is the recommended minimum number of agents?",
+      "options": {
+        "A": "Two",
+        "B": "Three",
+        "C": "Five",
+        "D": "Forty"
+      },
+      "correct": "B",
+      "explanation": "With three, one can be in maintenance and one can fail. A: One maintenance window plus one failure would leave none. C: More than the recommended minimum. D: This is the maximum per tenant, not the minimum. Source: Pass-through authentication: Quickstart"
+    }
+  },
+  {
+    "id": "d4fda171-c051-5703-bd0a-6ead78fdb684",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Where should you place additional pass-through authentication agents?",
+      "options": {
+        "A": "On servers in the perimeter network that accept inbound connections",
+        "B": "On Windows Server Core servers close to the domain controllers",
+        "C": "On Azure App Service instances in the region nearest your users",
+        "D": "On internal servers with domain controller and outbound internet access"
+      },
+      "correct": "D",
+      "explanation": "Agents need to reach domain controllers and make outbound connections. A: Perimeter deployment is not supported, and no inbound ports are needed. B: Server Core is not supported for the agent. C: The agent runs on your Windows servers with access to Active Directory. Source: Pass-through authentication: Quickstart"
+    }
+  },
+  {
+    "id": "37c329e9-c2b2-5a7d-a537-fbb495b6db43",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Users on domain-joined PCs inside the network should not be prompted for a password. You use password hash synchronization, and the devices cannot be Entra joined or hybrid joined. What should you do?",
+      "options": {
+        "A": "Enable Seamless SSO and add its URL to the intranet zone by Group Policy",
+        "B": "Enable Seamless SSO and add its URL to the trusted sites zone",
+        "C": "Deploy AD FS and publish it through Web Application Proxy",
+        "D": "Install extra pass-through agents on each user's subnet"
+      },
+      "correct": "A",
+      "explanation": "Browsers send the Kerberos ticket only to URLs in the intranet zone. B: The documented rollout uses the intranet zone. C: This adds a federation farm, which is unnecessary. D: Agents validate passwords and do not provide silent sign-on. Source: Seamless single sign-on: Quickstart"
+    }
+  },
+  {
+    "id": "41e733cd-016c-5f75-b4bc-ab436fba1ef0",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Seamless SSO is enabled. You need to follow Microsoft's guidance for the AZUREADSSOACC computer account. What should you do?",
+      "options": {
+        "A": "Enable Kerberos delegation on it for the sync server",
+        "B": "Delete it after the first successful sign-in",
+        "C": "Roll over its Kerberos decryption key at least every 30 days",
+        "D": "Let help desk staff manage it"
+      },
+      "correct": "C",
+      "explanation": "A leaked key could be used to impersonate synced users. A: Delegation should be disabled. B: Seamless SSO depends on the account. D: Only Domain Administrators should manage it. Source: Seamless single sign-on: Quickstart"
+    }
+  },
+  {
+    "id": "040f7933-a909-5592-b318-49045333a89a",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You will install Microsoft Entra Connect using express settings. Which on-premises account do you need?",
+      "options": {
+        "A": "An Enterprise Administrator account",
+        "B": "A Domain Users account",
+        "C": "A Schema Administrator account",
+        "D": "A local administrator on a domain controller"
+      },
+      "correct": "A",
+      "explanation": "Express settings require it. B: It lacks the rights to configure the forest. C: This is not the documented requirement. D: This is not the documented requirement. Source: Prerequisites for Microsoft Entra Connect"
+    }
+  },
+  {
+    "id": "55512048-f18a-5e87-84ae-a71dabe6bd0d",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You must sync a newly acquired company's forest that has no network connection to your own forest, into your existing tenant. Which should you use?",
+      "options": {
+        "A": "Microsoft Entra Connect Sync on your existing server",
+        "B": "A second Connect Sync server in staging mode",
+        "C": "Microsoft Entra Cloud Sync",
+        "D": "Microsoft Entra Domain Services"
+      },
+      "correct": "C",
+      "explanation": "It supports disconnected forests with lightweight agents and cloud-held configuration. A: It needs connectivity to all configured forests. B: A staging server does not export changes. D: It provides managed domain services, not forest synchronisation. Source: What is Microsoft Entra Cloud Sync?"
+    }
+  },
+  {
+    "id": "52255177-6155-5df1-aabe-19dd649bd885",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You want a standby Connect Sync server that keeps an up-to-date copy of identity data but writes nothing until you promote it. What should you configure?",
+      "options": {
+        "A": "A second active sync server",
+        "B": "Staging mode",
+        "C": "A disabled scheduler",
+        "D": "Selective password hash synchronization"
+      },
+      "correct": "B",
+      "explanation": "It imports and synchronises but does not export. A: Only one server should actively export to a tenant. C: The standby copy would go stale. D: This limits which passwords sync. Source: Plan, design, and implement Microsoft Entra Connect"
+    }
+  },
+  {
+    "id": "42548c57-daac-5b0c-a2d4-64c54222a6dd",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Your on-premises UPN suffix is contoso.local. Users must sign in to Microsoft Entra ID with their email addresses at contoso.com. What should you do before syncing?",
+      "options": {
+        "A": "Verify contoso.local as a custom domain and run express setup",
+        "B": "Run express setup and let it map the suffix for you",
+        "C": "Change the sourceAnchor attribute to mail",
+        "D": "Verify contoso.com and use the mail attribute as the sign-in ID"
+      },
+      "correct": "D",
+      "explanation": "A non-routable suffix cannot be verified, so choose a routable attribute as alternate sign-in ID. A: A non-routable domain cannot be verified. B: Express setup uses userPrincipalName, giving onmicrosoft.com names. C: sourceAnchor must be immutable and does not set the sign-in name. Source: Plan, design, and implement Microsoft Entra Connect"
+    }
+  },
+  {
+    "id": "876db22c-b23a-54d3-aa6d-e3f918f07ea4",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You disabled several accounts in Active Directory and need the change in Microsoft Entra ID now, using Connect Sync. Which command should you run?",
+      "options": {
+        "A": "Start-ADSyncSyncCycle -PolicyType Initial",
+        "B": "Set-ADSyncScheduler -SyncCycleEnabled $true",
+        "C": "Get-ADSyncScheduler",
+        "D": "Start-ADSyncSyncCycle -PolicyType Delta"
+      },
+      "correct": "D",
+      "explanation": "It runs an immediate cycle for changes only. A: This runs a slow full cycle that is not needed. B: This enables the scheduler without starting a cycle. C: This only shows the settings. Source: Microsoft Entra Connect Sync: Scheduler"
+    }
+  },
+  {
+    "id": "82b54206-2798-50be-81a0-efa4ad734f90",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "A new on-premises user has the same proxy address as an already synced user, and provisioning fails with a different immutableId. Which error is this?",
+      "options": {
+        "A": "ObjectTypeMismatch",
+        "B": "InvalidSoftMatch",
+        "C": "IdentityDataValidationFailed",
+        "D": "LargeObject"
+      },
+      "correct": "B",
+      "explanation": "Soft match finds an object that is already tied to another on-premises object. A: This arises when the conflicting objects are of different types. C: This concerns invalid characters or format. D: This concerns attributes that exceed limits. Source: Troubleshoot synchronization errors"
+    }
+  },
+  {
+    "id": "a0ebe7b2-fbc6-50ce-adba-6447b286b092",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An on-premises user cannot soft match a cloud user with the same UPN because the cloud user holds an admin role. What should you do first?",
+      "options": {
+        "A": "Run a full synchronization cycle",
+        "B": "Change the sourceAnchor attribute for all users",
+        "C": "Remove the admin roles from the cloud account",
+        "D": "Disable the sync scheduler"
+      },
+      "correct": "C",
+      "explanation": "Soft match is blocked for accounts with admin roles; restore them after matching. A: The role would still block the match. B: This would break matching for synced objects. D: This stops syncing and resolves nothing. Source: Troubleshoot synchronization errors"
+    }
+  },
+  {
+    "id": "e8e59962-096a-5817-a1a4-c462c226a6e6",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An operator must view Microsoft Entra Connect Health alerts but must not change settings. You need least privilege. Which role should you assign in Connect Health?",
+      "options": {
+        "A": "Reader",
+        "B": "Contributor",
+        "C": "Owner",
+        "D": "User Access Administrator"
+      },
+      "correct": "A",
+      "explanation": "Readers can view all information only. B: Contributors can also change settings. C: Owners can also manage access. D: It has no effect on Connect Health access. Source: Manage Microsoft Entra Health"
+    }
+  },
+  {
+    "id": "7bfe80d6-15d3-572e-b7e7-d9b9f2c489e1",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An administrator must use the Connect Health diagnose feature to fix a duplicated attribute error. Which is the least privileged Connect Health role that is sufficient?",
+      "options": {
+        "A": "Reader",
+        "B": "Owner",
+        "C": "Monitoring Reader",
+        "D": "Contributor"
+      },
+      "correct": "D",
+      "explanation": "The feature requires Contributor permission. A: Readers can only view. B: It works but also grants access management. C: It is not one of the Connect Health roles. Source: Manage Microsoft Entra Health"
+    }
+  },
+  {
+    "id": "9b33b8b3-6afc-5364-a3c6-c73522acdee3",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "You want Connect Health to monitor your AD FS environment. Which two things are required?",
+      "options": {
+        "A": "Entra ID P1 or P2, and the agent on each AD FS and proxy server",
+        "B": "Entra ID Free, and the agent on the Connect Sync server",
+        "C": "Entra ID P2 only, and no agent on any server",
+        "D": "Entra ID Governance, and the agent on a domain controller"
+      },
+      "correct": "A",
+      "explanation": "The feature needs premium licensing and agents on the servers being monitored. B: Health needs P1 or P2, and the sync server is not the AD FS farm. C: Agents are required, and P1 is enough. D: Governance licensing is not the requirement, and AD FS needs its own agents. Source: Install the Microsoft Entra Connect Health agents"
+    }
+  },
+  {
+    "id": "41527098-2966-5bc4-8509-c2e1b3df3289",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "Users must sign in with DOMAIN\\username rather than a UPN. Which method meets this requirement?",
+      "options": {
+        "A": "Password hash synchronization",
+        "B": "Federation with AD FS",
+        "C": "Pass-through authentication",
+        "D": "Password hash synchronization with Seamless SSO"
+      },
+      "correct": "B",
+      "explanation": "sAMAccountName sign-in needs federation. A: It supports UPN or alternate login ID. C: It does not support sAMAccountName sign-in. D: Seamless SSO adds silent sign-on, not sAMAccountName entry. Source: Choose the right authentication method for hybrid identity"
+    }
+  },
+  {
+    "id": "8c571395-6182-5290-962b-a2358d78cfbb",
+    "type": "mcq",
+    "domain": "user-identities",
+    "topic": "Implement and manage hybrid identity",
+    "difficulty": 2,
+    "source": "bank",
+    "tags": [
+      "user-identities",
+      "implement-and-manage-hybrid-identity",
+      "level-2",
+      "order:4",
+      "module:implement-manage-hybrid-identity",
+      "path:idmgmt",
+      "primary-path:idmgmt"
+    ],
+    "content": {
+      "question": "An administrator will configure AD FS federation through Microsoft Entra Connect. Without using Global Administrator, which Microsoft Entra roles are needed?",
+      "options": {
+        "A": "Hybrid Identity Administrator only",
+        "B": "Domain Name Administrator only",
+        "C": "Hybrid Identity Administrator and Domain Name Administrator",
+        "D": "Application Administrator and User Administrator"
+      },
+      "correct": "C",
+      "explanation": "Federation settings need permissions that the domain name role provides. A: It lacks some federation permissions. B: It cannot configure Connect. D: Neither covers hybrid configuration. Source: Prerequisites for Microsoft Entra Connect"
+    }
+  }
+]
